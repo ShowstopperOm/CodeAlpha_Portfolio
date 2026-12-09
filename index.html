@@ -1,307 +1,81 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Hari Om Pandey | Developer Portfolio</title>
-
-    <link rel="stylesheet" href="style.css">
-
-    <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hari Om Pandey | BCA Student & Aspiring Software Developer</title>
+<meta name="description" content="Hari Om Pandey is a first-year BCA student at PSIT, Kanpur, learning C, OOP and software development.">
+<meta name="theme-color" content="#0E1220">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <!-- NAVBAR -->
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a class="logo" href="#top">Hari<span>.</span></a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certificates">Certificates</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
 
-    <header>
-        <nav class="navbar">
-
-            <h2 class="logo">Hari<span>.</span></h2>
-
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-
-            <a href="#contact" class="nav-btn">Let's Talk</a>
-
-        </nav>
-    </header>
-
-
-    <!-- HOME SECTION -->
-
-    <section id="home" class="hero">
-
-        <div class="hero-content">
-
-            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
-
-            <h1>
-                Hi, I'm <span>Hari Om Pandey</span>
-            </h1>
-
-            <h2>I'm a <span id="typing"></span></h2>
-
-            <p>
-                A passionate BCA student interested in Web Development,
-                Programming, Artificial Intelligence and Technology.
-                I love learning new technologies and building creative projects.
-            </p>
-
-            <div class="hero-buttons">
-
-                <a href="#projects" class="btn">Explore Projects</a>
-
-                <a href="resume.pdf" class="btn secondary" download>
-                    Download Resume
-                </a>
-
-            </div>
-
-            <div class="social-links">
-
-                <a href="https://github.com/YOUR_USERNAME" target="_blank">
-                    <i class="fab fa-github"></i>
-                </a>
-
-                <a href="https://linkedin.com/in/YOUR_USERNAME" target="_blank">
-                    <i class="fab fa-linkedin"></i>
-                </a>
-
-            </div>
-
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Hari Om Pandey</h1>
+        <p class="role">BCA student · Aspiring software developer</p>
+        <p>I'm a first-year BCA student at PSIT, Kanpur. I'm learning to write clean C and object-oriented code, and I enjoy turning problems into working programs.</p>
+        <div class="btns">
+          <a class="btn primary" href="#projects">See my work</a>
+          <a class="btn" href="#contact">Get in touch</a>
         </div>
-
-        <div class="hero-image">
-
-            <div class="profile-circle">
-                <i class="fas fa-user"></i>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ABOUT SECTION -->
-
-    <section id="about" class="about">
-
-        <h2 class="section-title">About <span>Me</span></h2>
-
-        <div class="about-content">
-
-            <h3>Passionate Learner & Future Developer</h3>
-
-            <p>
-                Hello! I'm Hari Om Pandey, a BCA student at PSIT College
-                of Higher Education.
-
-                I am passionate about technology, programming and web
-                development. I enjoy exploring new technologies and
-                improving my technical skills.
-
-                My goal is to become a skilled developer and create
-                meaningful digital solutions.
-            </p>
-
-            <div class="about-details">
-
-                <p><b>Education:</b> BCA</p>
-                <p><b>College:</b> PSIT College of Higher Education</p>
-                <p><b>Location:</b> Kanpur, Uttar Pradesh</p>
-                <p><b>Interests:</b> Web Development, AI, Programming</p>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- SKILLS SECTION -->
-
-    <section id="skills" class="skills">
-
-        <h2 class="section-title">My <span>Skills</span></h2>
-
-        <div class="skills-container">
-
-            <div class="skill-card">
-                <i class="fab fa-html5"></i>
-                <h3>HTML</h3>
-                <p>Web Structure</p>
-            </div>
-
-            <div class="skill-card">
-                <i class="fab fa-css3-alt"></i>
-                <h3>CSS</h3>
-                <p>Web Styling</p>
-            </div>
-
-            <div class="skill-card">
-                <i class="fab fa-js"></i>
-                <h3>JavaScript</h3>
-                <p>Web Interactivity</p>
-            </div>
-
-            <div class="skill-card">
-                <i class="fas fa-code"></i>
-                <h3>C Programming</h3>
-                <p>Programming</p>
-            </div>
-
-            <div class="skill-card">
-                <i class="fab fa-python"></i>
-                <h3>Python</h3>
-                <p>Programming</p>
-            </div>
-
-            <div class="skill-card">
-                <i class="fas fa-database"></i>
-                <h3>SQL</h3>
-                <p>Database Basics</p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- PROJECTS SECTION -->
-
-    <section id="projects" class="projects">
-
-        <h2 class="section-title">My <span>Projects</span></h2>
-
-        <div class="project-container">
-
-            <div class="project-card">
-
-                <i class="fas fa-calculator project-icon"></i>
-
-                <h3>Modern Calculator</h3>
-
-                <p>
-                    A responsive calculator built using HTML, CSS
-                    and JavaScript with basic arithmetic operations.
-                </p>
-
-                <span>HTML | CSS | JavaScript</span>
-
-            </div>
-
-
-            <div class="project-card">
-
-                <i class="fas fa-shield-alt project-icon"></i>
-
-                <h3>XEROX-CYBER</h3>
-
-                <p>
-                    A cybersecurity-focused project developed
-                    for Catalyst Hack 2026.
-                </p>
-
-                <span>Web Development | Cybersecurity</span>
-
-                <a href="https://xerox-shield.netlify.app/"
-                target="_blank" class="project-link">
-                    View Project →
-                </a>
-
-            </div>
-
-
-            <div class="project-card">
-
-                <i class="fas fa-globe project-icon"></i>
-
-                <h3>Personal Portfolio</h3>
-
-                <p>
-                    A personal portfolio website showcasing
-                    my skills, education and projects.
-                </p>
-
-                <span>HTML | CSS | JavaScript</span>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- EXPERIENCE SECTION -->
-
-    <section id="experience" class="experience">
-
-        <h2 class="section-title">My <span>Experience</span></h2>
-
-        <div class="experience-card">
-
-            <h3>Frontend Development Intern</h3>
-
-            <h4>CodeAlpha | 2026</h4>
-
-            <p>
-                Working on frontend development projects using
-                HTML, CSS and JavaScript while improving my
-                practical web development skills.
-            </p>
-
-        </div>
-
-    </section>
-
-
-    <!-- CONTACT SECTION -->
-
-    <section id="contact" class="contact">
-
-        <h2 class="section-title">Contact <span>Me</span></h2>
-
-        <p>
-            Have a project idea or collaboration opportunity?
-            Feel free to connect with me.
-        </p>
-
-        <div class="contact-links">
-
-            <a href="https://github.com/YOUR_USERNAME">
-                <i class="fab fa-github"></i> GitHub
-            </a>
-
-            <a href="https://linkedin.com/in/YOUR_USERNAME">
-                <i class="fab fa-linkedin"></i> LinkedIn
-            </a>
-
-        </div>
-
-    </section>
-
-
-    <!-- FOOTER -->
-
-    <footer>
-
-        <p>
-            © 2026 Hari Om Pandey | Built with HTML, CSS & JavaScript
-        </p>
-
-    </footer>
-
-
-    <script src="script.js"></script>
-
-</body>
-</html>
+      </div>
+      <div class="code" aria-hidden="true">
+        <div class="bar"><i></i><i></i><i></i>&nbsp; hello.c</div>
+        <pre id="typed"></pre>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <div>
+        <h2>About me</h2>
+        <p>I started my BCA at PSIT College of Higher Education in 2026. I'm building a strong base in programming, problem solving and software development, and I like learning new technologies as I go.</p>
+        <p>I speak English and Hindi, and I enjoy explaining ideas clearly, whether in a team project, a presentation or a viva.</p>
+      </div>
+      <div class="facts">
+        <div class="fact"><b>Kanpur, UP</b><span>Based in India</span></div>
+        <div class="fact"><b>BCA, 2026 batch</b><span>PSIT College of Higher Education</span></div>
+        <div class="fact"><b>English · Hindi</b><span>Languages</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="chips">
+        <span class="chip">C Programming</span>
+        <span class="chip">Object-Oriented Programming</span>
+        <span class="chip">Problem Solving</span>
+        <span class="chip">Communication</span>
+      </div>
+      <p class="learn">Currently exploring: software development, web basics and new technologies. Add each new skill here as you learn it.</p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <div class="grid">
+        <!-- Replace these cards with your real projects. Copy one
